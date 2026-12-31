@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSafe | Awareness Hub</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span>🛡️</span> CyberSafe
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#threats">Threats</a></li>
+                <li><a href="#tips">Safety Tips</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+
+            <a href="#quiz" class="nav-btn">
+                Test Knowledge
+            </a>
+
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                YOUR DIGITAL SAFETY STARTS HERE
+            </span>
+
+            <h1>
+                Stay Smart<br>
+                Stay Safe<br>
+                <span>Stay CyberSafe</span>
+            </h1>
+
+            <p>
+                Learn about cyber threats, understand online
+                risks and develop safe digital habits.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#threats" class="primary-btn">
+                    Explore Security
+                </a>
+
+                <a href="#quiz" class="secondary-btn">
+                    Take a Quiz
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="shield">🛡️</div>
+            <p>Protect Your Digital World</p>
+        </div>
+
+    </section>
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2 id="topicsCount">0</h2>
+            <p>Security Topics</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="tipsCount">0</h2>
+            <p>Safety Tips</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="quizCount">0</h2>
+            <p>Quiz Questions</p>
+        </div>
+
+    </section>
+
+    <section class="threats" id="threats">
+
+        <div class="section-heading">
+            <span>LEARN & PROTECT</span>
+            <h2>Understand Cyber Threats</h2>
+            <p>Know the risks before they become problems.</p>
+        </div>
+
+        <div class="threat-container" id="threatContainer">
+            <!-- JavaScript adds threat cards here -->
+        </div>
+
+    </section>
+
+    <section class="tips" id="tips">
+
+        <div class="section-heading">
+            <span>STAY PROTECTED</span>
+            <h2>Essential Safety Tips</h2>
+        </div>
+
+        <div class="tips-container" id="tipsContainer">
+            <!-- JavaScript adds safety tips here -->
+        </div>
+
+    </section>
+
+    <section class="quiz" id="quiz">
+
+        <div class="section-heading">
+            <span>TEST YOUR KNOWLEDGE</span>
+            <h2>Cybersecurity Quiz</h2>
+            <p>Check what you have learned.</p>
+        </div>
+
+        <div class="quiz-box">
+
+            <div id="quizContent">
+                <h3 id="question">Ready to test your knowledge?</h3>
+
+                <div id="options"></div>
+
+                <p id="feedback"></p>
+
+                <button id="nextBtn" class="primary-btn">
+                    Start Quiz
+                </button>
+            </div>
+
+            <div id="result" class="result"></div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h2>🛡️ CyberSafe</h2>
+
+        <p>
+            Think Before You Click. Stay Safe Online.
+        </p>
+
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
